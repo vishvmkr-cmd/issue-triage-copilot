@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ISS-104", "kind": "issue", "title": "CSV export keeps the previous filter",
+    "text": "After changing a date filter and exporting immediately, the downloaded CSV contained rows from the previous date range. The table on screen showed the new range.",
+    "links": ["DOC-EXPORT"]
+  },
+  {
+    "id": "ISS-117", "kind": "issue", "title": "Duplicate invoices when Save is clicked twice",
+    "text": "A second click on Save before the first request finished created two invoices with the same customer and amount. The invoice list showed both records.",
+    "links": ["DOC-INVOICES"]
+  },
+  {
+    "id": "ISS-128", "kind": "issue", "title": "Keyboard focus disappears after closing the filter dialog",
+    "text": "Closing the filters with Escape returned keyboard focus to the page body. Pressing Tab started again from the navigation.",
+    "links": ["DOC-FOCUS"]
+  },
+  {
+    "id": "ISS-139", "kind": "issue", "title": "Chart labels overlap on a narrow screen",
+    "text": "The weekly chart rendered every date label at mobile widths. Labels overlapped after rotating the device into portrait orientation.",
+    "links": ["DOC-CHARTS"]
+  },
+  {
+    "id": "DOC-EXPORT", "kind": "doc", "title": "Export request contract",
+    "text": "An export must use the same filter snapshot as the visible table. Compare the selected date range with the request parameters and the first and last dates in the CSV."
+  },
+  {
+    "id": "DOC-INVOICES", "kind": "doc", "title": "Invoice submission lifecycle",
+    "text": "The form keeps Save disabled while an invoice request is pending. Review the click count, request count and resulting invoice identifiers together."
+  },
+  {
+    "id": "DOC-FOCUS", "kind": "doc", "title": "Dialog focus restoration",
+    "text": "When a dialog closes, keyboard focus should return to its trigger. Record the focused element before opening the dialog and after dismissing it with Escape."
+  },
+  {
+    "id": "DOC-CHARTS", "kind": "doc", "title": "Responsive chart axes",
+    "text": "The chart selects a tick interval based on the container width. Compare the available width and visible date labels before and after rotating the device."
+  }
+]
